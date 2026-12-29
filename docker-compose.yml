@@ -1,0 +1,11 @@
+services:
+  api:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      OPENEVAL_DB: /data/openeval.db
+    volumes:
+      - openeval-data:/data
+volumes:
+  openeval-data:

@@ -1,0 +1,9 @@
+{
+  "name": "General knowledge smoke tests",
+  "description": "A tiny example suite for testing basic response matching.",
+  "examples": [
+    {"prompt":"What is the capital of France?","expected":"Paris","required_terms":["Paris"]},
+    {"prompt":"Name the largest planet in our solar system.","expected":"Jupiter","required_terms":["Jupiter"]},
+    {"prompt":"What gas do plants absorb during photosynthesis?","expected":"Carbon dioxide","required_terms":["carbon dioxide"]}
+  ]
+}
